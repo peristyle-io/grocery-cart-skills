@@ -64,8 +64,7 @@ The connector's tools can change things, not only look them up:
   likes and dislikes, saved recipes and shops, private ratings and notes,
   whether an order went through, and your email for Peristyle updates if you
   give it.
-- **Sending:** your feedback, or a report that a product was the wrong match,
-  to the Peristyle team when you ask.
+- **Sending:** your feedback to the Peristyle team, when you ask.
 - **Deleting:** clear preferences and rules, remove saved recipes, shops and
   pantry items, turn off the pantry and erase it, or permanently delete your
   Peristyle account and its data.
