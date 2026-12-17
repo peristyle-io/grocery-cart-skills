@@ -64,8 +64,11 @@ The connector's tools can change things, not only look them up:
   likes and dislikes, saved recipes and shops, private ratings and notes,
   whether an order went through, and your email for Peristyle updates if you
   give it.
-- **Deleting:** remove what you saved, turn off the pantry and erase it, or
-  permanently delete your Peristyle account and its data.
+- **Sending:** your feedback, or a report that a product was the wrong match,
+  to the Peristyle team when you ask.
+- **Deleting:** clear preferences and rules, remove saved recipes, shops and
+  pantry items, turn off the pantry and erase it, or permanently delete your
+  Peristyle account and its data.
 - **Recipe library:** a recipe page you link is added to Peristyle's shared
   library, credited to its source.
 

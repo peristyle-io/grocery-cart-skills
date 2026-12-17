@@ -1,7 +1,7 @@
 {
   "name": "grocery-cart",
   "displayName": "Peristyle Grocery Cart",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "description": "Turn any recipe or shopping list into a ready-to-checkout cart at Kroger, Walmart or independent food shops.",
   "author": {
     "name": "Peristyle",
@@ -19,6 +19,5 @@
     "mcp-apps"
   ],
   "skills": "./skills",
-  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://peristyle.io/privacy"
 }
