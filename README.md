@@ -31,16 +31,15 @@ npx skills add https://github.com/peristyle-io/grocery-cart-skills --skill groce
 serves this same skill over MCP (Skills over MCP extension), so ChatGPT can
 import it from the connector.
 
-## MCP Server
+## Connector
 
-Pair the skill with the MCP server for full cart support (product matching, add to cart). Kroger requires a one-time OAuth connect; Walmart tools are always available and require no user sign-in.
+The plugin includes one connector, the hosted Peristyle Grocery Cart server at
+`https://mcp.peristyle.io/mcp` (declared in [.mcp.json](.mcp.json)). There is
+nothing to install or run on your computer. Adding it opens a one-time Peristyle
+sign-in. Kroger carts also need a one-time Kroger sign-in; Walmart needs none.
 
-**Claude Code:**
-```bash
-claude mcp add peristyle-grocery-cart -- peristyle-grocery-cart-mcp
-```
-
-**Claude.ai, Cursor, Zed:** connect to `https://mcp.peristyle.io/mcp` in your client's MCP or integrations settings.
+**Cursor, Zed:** connect to the same address in your client's MCP or
+integrations settings.
 
 ## Use it
 
