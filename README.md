@@ -60,12 +60,14 @@ The connector's tools can change things, not only look them up:
   order, and they can't remove items from your Kroger cart.
 - **Account access:** connect or disconnect your Kroger and Shop accounts.
   Connecting needs your own sign-in.
-- **Saving:** keep and change your preferences, brand rules, pantry, product
-  likes and dislikes, whether an order went through, and your email for
-  Peristyle updates if you give it.
-- **Deleting:** clear saved preferences, remove pantry items, turn off the
-  pantry and erase it, or permanently delete your Peristyle account and its
-  data.
+- **Saving:** keep and change your preferences, shopping rules, pantry, product
+  likes and dislikes, saved recipes and shops, private ratings and notes,
+  whether an order went through, and your email for Peristyle updates if you
+  give it.
+- **Sending:** your feedback to the Peristyle team, when you ask.
+- **Deleting:** clear preferences and rules, remove saved recipes, shops and
+  pantry items, turn off the pantry and erase it, or permanently delete your
+  Peristyle account and its data.
 - **Recipe library:** a recipe page you link is added to Peristyle's shared
   library, credited to its source.
 
