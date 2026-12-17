@@ -61,8 +61,9 @@ The connector's tools can change things, not only look them up:
 - **Account access:** connect or disconnect your Kroger and Shop accounts.
   Connecting needs your own sign-in.
 - **Saving:** keep and change your preferences, shopping rules, pantry, product
-  likes and dislikes, saved recipes and shops, private ratings and notes, and
-  whether an order went through.
+  likes and dislikes, saved recipes and shops, private ratings and notes,
+  whether an order went through, and your email for Peristyle updates if you
+  give it.
 - **Deleting:** remove what you saved, turn off the pantry and erase it, or
   permanently delete your Peristyle account and its data.
 - **Recipe library:** a recipe page you link is added to Peristyle's shared
