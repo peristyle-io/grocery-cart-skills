@@ -342,21 +342,6 @@ that here rather than answering with something else.
 
 ---
 
-## Comparing prices at Kroger and Walmart (only when asked)
-
-When the user asks whether the list is cheaper at the other store, call
-`compare_store_prices(store, items=[…])` with the same picks you'd pass
-`review_shopping_list`. Never offer it yourself.
-
-- Give both totals and the two or three biggest differences, and say how many
-  items were compared. Lines marked `not_compared` aren't in the totals: say why
-  in a few words (another size, sold by weight, nothing alike there).
-- Don't push a switch. `cart_plans` has the items ready for staying, switching,
-  or buying each item where it costs less (two carts).
-- Nothing is in a cart yet. The usual confirmation still applies.
-
----
-
 ## Wrong items, and feedback about Peristyle
 
 - **The wrong product** ("that's drink mix, I asked for gravy mix"): swap
