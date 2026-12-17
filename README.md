@@ -51,6 +51,26 @@ interactive list with photos, prices, swaps and quantity steppers on hosts
 that support MCP Apps and ChatGPT apps. Nothing goes in your cart until you
 approve it.
 
+## What its tools can do
+
+The connector's tools can change things, not only look them up:
+
+- **Carts:** add items you confirm to your Kroger cart, and make Walmart cart
+  links and Shopify checkout links for you to open. They never pay or place an
+  order, and they can't remove items from your Kroger cart.
+- **Account access:** connect or disconnect your Kroger and Shop accounts.
+  Connecting needs your own sign-in.
+- **Saving:** keep and change your preferences, brand rules, pantry, product
+  likes and dislikes, whether an order went through, and your email for
+  Peristyle updates if you give it.
+- **Deleting:** clear saved preferences, remove pantry items, turn off the
+  pantry and erase it, or permanently delete your Peristyle account and its
+  data.
+- **Recipe library:** a recipe page you link is added to Peristyle's shared
+  library, credited to its source.
+
+They don't send messages or post anything for you.
+
 ## Data
 
 The plugin sends the recipe or ingredient list you ask about, your store
@@ -59,7 +79,7 @@ Grocery Cart service at `mcp.peristyle.io`, which calls Kroger's or Walmart's
 product APIs on your behalf. Kroger cart writes use your own Kroger sign-in
 (OAuth) and are add-only; Walmart carts are a link you open yourself.
 Preferences and the opt-in pantry are stored with your Peristyle account;
-privacy policy: https://api.peristyle.io/privacy.
+privacy policy: https://peristyle.io/privacy.
 
 ## License
 
